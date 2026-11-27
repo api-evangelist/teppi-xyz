@@ -64,17 +64,42 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Teppi provides a machine delivery record service, tracking paid API calls and MCP server activity. It records endpoint responses, monitors over 168,000 endpoints, and offers transparency on paid calls, findings, and error rates. The platform aggregates data from x402 and MPP payment systems, presenting a public ledger of API usage and reliability.
+Teppi provides a machine delivery record platform that tracks paid API calls, endpoint usage, and MCP server activity. The service monitors over 169,150 endpoints, records 7,082 paid calls, and aggregates data from 36,361 MCP servers. It offers transparency on endpoint performance, payment details, and error reporting, helping developers understand and audit their API interactions.
 
-**Areas:** Company · API · Monitoring · Transparency · Data
+**Areas:** Delivery Record · Developer API · Tools
 
 ## Teppi on APIs.io
 
 Everything profiled for Teppi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/teppi-xyz/](https://apis.io/providers/teppi-xyz/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (26)
 
-- [Teppi API](https://apis.io/apis/teppi-xyz/teppi-api/) — Teppi API provides endpoints to check payment records and grades.
+- [Teppi Archive API](https://apis.io/apis/teppi-xyz/teppi-xyz-archive-api/) — The archive API from Teppi — 2 operation(s) for archive.
+- [Teppi Buy API](https://apis.io/apis/teppi-xyz/teppi-xyz-buy-api/) — The buy API from Teppi — 2 operation(s) for buy.
+- [Teppi Changes API](https://apis.io/apis/teppi-xyz/teppi-xyz-changes-api/) — The changes API from Teppi — 1 operation(s) for changes.
+- [Teppi Check API](https://apis.io/apis/teppi-xyz/teppi-xyz-check-api/) — The check API from Teppi — 1 operation(s) for check.
+- [Teppi Company API](https://apis.io/apis/teppi-xyz/teppi-xyz-company-api/) — The company API from Teppi — 1 operation(s) for company.
+- [Teppi Corrections API](https://apis.io/apis/teppi-xyz/teppi-xyz-corrections-api/) — The corrections API from Teppi — 2 operation(s) for corrections.
+- [Teppi Escrow API](https://apis.io/apis/teppi-xyz/teppi-xyz-escrow-api/) — The escrow API from Teppi — 2 operation(s) for escrow.
+- [Teppi Evaluate API](https://apis.io/apis/teppi-xyz/teppi-xyz-evaluate-api/) — The evaluate API from Teppi — 1 operation(s) for evaluate.
+- [Teppi Evidence API](https://apis.io/apis/teppi-xyz/teppi-xyz-evidence-api/) — The evidence API from Teppi — 1 operation(s) for evidence.
+- [Teppi Exposure API](https://apis.io/apis/teppi-xyz/teppi-xyz-exposure-api/) — The exposure API from Teppi — 1 operation(s) for exposure.
+- [Teppi Feed API](https://apis.io/apis/teppi-xyz/teppi-xyz-feed-api/) — The feed API from Teppi — 2 operation(s) for feed.
+- [Teppi Grade API](https://apis.io/apis/teppi-xyz/teppi-xyz-grade-api/) — The grade API from Teppi — 1 operation(s) for grade.
+- [Teppi Index API](https://apis.io/apis/teppi-xyz/teppi-xyz-index-api/) — The index API from Teppi — 1 operation(s) for index.
+- [Teppi Ledger API](https://apis.io/apis/teppi-xyz/teppi-xyz-ledger-api/) — The ledger API from Teppi — 1 operation(s) for ledger.
+- [Teppi Market API](https://apis.io/apis/teppi-xyz/teppi-xyz-market-api/) — The market API from Teppi — 1 operation(s) for market.
+- [Teppi MCP API](https://apis.io/apis/teppi-xyz/teppi-xyz-mcp-api/) — The mcp API from Teppi — 1 operation(s) for mcp.
+- [Teppi Model API](https://apis.io/apis/teppi-xyz/teppi-xyz-model-api/) — The model API from Teppi — 1 operation(s) for model.
+- [Teppi PDF API](https://apis.io/apis/teppi-xyz/teppi-xyz-pdf-api/) — The pdf API from Teppi — 1 operation(s) for pdf.
+- [Teppi Plan API](https://apis.io/apis/teppi-xyz/teppi-xyz-plan-api/) — The plan API from Teppi — 1 operation(s) for plan.
+- [Teppi Policy API](https://apis.io/apis/teppi-xyz/teppi-xyz-policy-api/) — The policy API from Teppi — 1 operation(s) for policy.
+- [Teppi Receipt API](https://apis.io/apis/teppi-xyz/teppi-xyz-receipt-api/) — The receipt API from Teppi — 1 operation(s) for receipt.
+- [Teppi Records API](https://apis.io/apis/teppi-xyz/teppi-xyz-records-api/) — The records API from Teppi — 1 operation(s) for records.
+- [Teppi Research API](https://apis.io/apis/teppi-xyz/teppi-xyz-research-api/) — The research API from Teppi — 1 operation(s) for research.
+- [Teppi Search API](https://apis.io/apis/teppi-xyz/teppi-xyz-search-api/) — The search API from Teppi — 1 operation(s) for search.
+- [Teppi Wallet API](https://apis.io/apis/teppi-xyz/teppi-xyz-wallet-api/) — The wallet API from Teppi — 1 operation(s) for wallet.
+- [Teppi Watch API](https://apis.io/apis/teppi-xyz/teppi-xyz-watch-api/) — The watch API from Teppi — 3 operation(s) for watch.
 
 ### Published properties
 
@@ -111,32 +136,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 24.1** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 33.5** — thin · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 0.0 |
+| Discoverability | 53.6 |
+| Contract quality | 36.0 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 16.7 |
+| Developer ergonomics | 23.1 |
 | Access clarity | 23.4 |
 
-**Agent readiness 10.8** — agent-aware
+**Agent readiness 28.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | flavored (partial credit) |
@@ -145,12 +170,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
